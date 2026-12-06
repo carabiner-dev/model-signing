@@ -3,7 +3,7 @@ module github.com/carabiner-dev/model-signing
 go 1.27.0
 
 require (
-	github.com/carabiner-dev/hasher v0.2.4
+	github.com/carabiner-dev/hasher v0.3.0
 	github.com/in-toto/attestation v1.2.0
 	github.com/policylabs/signer v0.7.0
 	github.com/sigstore/sigstore v1.11.4
