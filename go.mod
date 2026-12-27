@@ -5,7 +5,7 @@ go 1.27.3
 require (
 	github.com/carabiner-dev/hasher v0.3.0
 	github.com/in-toto/attestation v1.2.0
-	github.com/policylabs/signer v0.8.0
+	github.com/policylabs/signer v0.8.1
 	github.com/sigstore/sigstore v1.11.4
 	github.com/sigstore/sigstore-go v1.4.2
 	github.com/spf13/cobra v1.10.2
@@ -39,15 +39,15 @@ require (
 	github.com/go-openapi/runtime v0.33.6 // indirect
 	github.com/go-openapi/runtime/server-middleware v0.33.5 // indirect
 	github.com/go-openapi/spec v1.0.2 // indirect
-	github.com/go-openapi/strfmt v0.27.5 // indirect
-	github.com/go-openapi/swag/conv v0.29.3 // indirect
+	github.com/go-openapi/strfmt v0.28.0 // indirect
+	github.com/go-openapi/swag/conv v0.30.0 // indirect
 	github.com/go-openapi/swag/fileutils v0.29.3 // indirect
 	github.com/go-openapi/swag/jsonutils v0.29.3 // indirect
 	github.com/go-openapi/swag/loading v0.29.2 // indirect
 	github.com/go-openapi/swag/mangling v0.29.2 // indirect
 	github.com/go-openapi/swag/pools v0.29.3 // indirect
 	github.com/go-openapi/swag/stringutils v0.29.3 // indirect
-	github.com/go-openapi/swag/typeutils v0.29.3 // indirect
+	github.com/go-openapi/swag/typeutils v0.30.0 // indirect
 	github.com/go-openapi/swag/yamlutils v0.29.2 // indirect
 	github.com/go-openapi/validate v1.0.3 // indirect
 	github.com/go-viper/mapstructure/v2 v2.5.0 // indirect
